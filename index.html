@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sudoku</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+    <h2>Sudoku</h2>
+    <div id="levelButtons">
+        <button onclick="setLevel('easy')">Easy</button>
+        <button onclick="setLevel('normal')">Normal</button>
+        <button onclick="setLevel('hard')">Hard</button>
+    </div>
+    <div id="board"></div>
+    <div id="numbers"></div>
+    <button onclick="solve()">Solve</button>
+    <button onclick="reset()">Reset</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
